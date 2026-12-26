@@ -1,0 +1,21 @@
+# Rust build artifacts
+/target/
+*.exe
+StardewModUpdater
+
+# User data & sensitive session files (NEVER commit!)
+/browser_profile/
+/backups/
+/downloads/
+/settings.json
+*.zip
+*.7z
+*.rar
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp

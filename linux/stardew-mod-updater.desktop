@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Stardew Mod Güncelleyici
+Comment=Stardew Valley modlarını Nexus Mods üzerinden yönet ve güncelle (Rust)
+Exec=/BURAYA/KLASOR/YOLU/stardew-mod-updater-linux/StardewModUpdater
+Icon=/BURAYA/KLASOR/YOLU/stardew-mod-updater-linux/assets/app.png
+Terminal=false
+Categories=Game;Utility;
